@@ -2,6 +2,34 @@
 layout: default
 title: Home
 ---
+<style>
+    /* --- CSS VARIABLES FOR EASY CUSTOMIZATION --- */
+    :root {
+        --primary-color: #4A90E2;
+        --text-color: #333333;
+        --bg-color: #f9f9fa;
+        --card-bg: #ffffff;
+        --font-main: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        --transition-speed: 0.3s;
+  }
+
+    @font-face {
+      font-family: 'JetBrainsMono';
+      src: url('assets/fonts/JetBrainsMono-Regular.woff2') format('woff2'),
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+  }
+
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+    padding: 20px;
+    font-family: JetBrainsMono;
+  }
+}
+</style>
    <section class="hero">
         <h1>Wizard Cleaning Simulator</h1>
         <p>A cleaning sim with magic, story, and a bit of platforming! Explore a medieval castle, uncover secrets, and put everything back in order.</p>
@@ -55,3 +83,16 @@ title: Home
     </section>
 
     <hr>
+  
+<section class="contact">
+        <h2>Contact</h2>
+        <div class="contact-links">
+            <img src="assets/images/Discord-Symbol-Blurple.png" alt="Discord Logo" class="discord-icon">
+            <p><a href="https://discord.gg/mFKzS7xkad">Join Our Discord!</a></p>
+            
+            <img src="assets/images/HeadMasterCat_02.png" alt="Cat Icon" class="cat-icon">
+            <p><a href="mailto:wizardcleaningsim@gmail.com">Email Us!</a><br>
+            wizardcleaningsim@gmail.com</p>
+        </div>
+    </section>
+</div>

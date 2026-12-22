@@ -91,7 +91,6 @@ h1, h2, h3 {
      color: #FFF;
      display: flex;
      justify-content: center;
-
 }
 
  /* --- HERO SECTION --- */
@@ -177,7 +176,7 @@ h1, h2, h3 {
      background-color: #111;
      color: #fff;
      text-align: center;
-     padding: 40px 20px;
+     padding: 10px 10px;
      margin-top: auto;
  }
 
@@ -201,12 +200,13 @@ h1, h2, h3 {
     width: auto !important;
     display: block;
     margin: 20px auto 10px auto;
+    padding: 5px;
   }
     .cat-icon {
     height: 80px !important;
     width: auto !important;
     display: block;
-    margin: 20px auto 10px auto;
+    margin: 10px auto 0px auto;
   }
   .game-logo {
     width: 500px !important;
