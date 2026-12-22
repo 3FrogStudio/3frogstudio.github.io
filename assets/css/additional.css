@@ -103,6 +103,7 @@ h1, h2, h3 {
      background-image: url("../images/GameScreenshot_00.png");
      background-repeat: no-repeat;
      background-size: cover;
+     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
  }
 
  .hero h1 {
