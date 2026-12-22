@@ -1,75 +1,44 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
+<html>
   <head>
-    <meta charset='utf-8'>
-    <meta name="viewport" content="width=device-width,maximum-scale=2">
-    <link rel="stylesheet" href="{{ '/assets/css/style.scss' | relative_url }}">
-    {% seo %}
-    
-    <style>
-      /* FORCE HEADER BACKGROUND */
-      #header_wrap {
-        background: url("assets/images/header-bg.jpg") center center / cover no-repeat !important;
-        min-height: 400px !important;
-        display: flex !important;
-        justify-content: center !important;
-        align-items: center !important;
-        padding: 0 !important;
-      }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3frogstudio</title>
+    <link href="../assets/css/additional.css" rel="stylesheet" type="text/css" media="all">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    </head>
 
-      /* FORCE SIDE-BY-SIDE CENTERING */
-      #header_wrap .inner {
-        display: flex !important;
-        flex-direction: row !important;
-        justify-content: center !important;
-        align-items: center !important;
-        width: 100% !important;
-        max-width: 1200px !important;
-        margin: 0 auto !important;
-        gap: 60px !important;
-        float: none !important; /* Kills theme float */
-      }
+<body>
+    <header>
+        <nav>
+            <a href="#" class="logo"><img src="../assets/images/3frogLogo.png" width="100px">3 frog studio</a>
+            <ul class="nav-links">
+                <li><a href="#">home</a></li>
+                <li><a href="#">about us</a></li>
+                <li><a href="#">contact</a></li>
+                <li><a href="https://store.steampowered.com/app/4431630/Wizard_Cleaning_Simulator/" class="btn">wishlist us on steam!</a></li>
+            </ul>
+        </nav>
+    </header>
 
-      /* HIDE AUTOMATIC TEXT */
-      #header_wrap h1, #header_wrap h2 {
-        display: none !important;
-      }
+<main>
+{{ content }}
+</main>
 
-      /* IMAGE SIZING */
-      .header-logo-img {
-        width: 400px !important;
-        height: auto !important;
-      }
 
-      .discord-img-link {
-        width: 200px !important;
-        height: auto !important;
-        transform: translateY(200px);
-      }
-    </style>
-  </head>
-  <body>
-
-    <div id="header_wrap" class="outer">
-        <header class="inner">
-          <img class="header-logo-img" src="{{ '/assets/images/logo-small.png' | relative_url }}" alt="Logo">
-          
-          <a href="https://discord.gg/mFKzS7xkad">
-            <img class="discord-img-link" src="{{ '/assets/images/disco.jpg' | relative_url }}" alt="Join Discord">
-          </a>
-        </header>
-    </div>
-
-    <div id="main_content_wrap" class="outer">
-      <section id="container" class="inner">
-        {{ content }}
-      </section>
-    </div>
-
-    <div id="footer_wrap" class="outer">
-      <footer class="inner">
-        <p>© 2025 3 Frog Studio</p>
-      </footer>
-    </div>
-  </body>
+<footer>
+<section class="contact">
+        <h2>Contact</h2>
+        <ul class="contact-links">
+            <li><a href="https://discord.gg/mFKzS7xkad"><img src="../assets/images/Discord-Symbol-Blurple.png" alt="Discord Logo" class="discord-icon">Join Our Discord!</a></li>
+            <li><a href="mailto:wizardcleaningsim@gmail.com"><img src="../assets/images/HeadMasterCat_02.png" alt="Cat Icon" class="cat-icon">Email Us!</a><br></li>
+        </div>
+    </section>
+</div>
+</body>
+    <footer>
+        <p>© 3 Frog Studio 2026</p>
+    </footer>
 </html>
