@@ -3,6 +3,14 @@ h1, h2, h3 {
   font-family: "Nunito";
   }
 
+    @font-face {
+      font-family: 'JetBrainsMono';
+      src: url('assets/fonts/JetBrainsMono-Regular.woff2') format('woff2'),
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+  }
+
 
  /* --- CSS VARIABLES FOR EASY CUSTOMIZATION --- */
  :root {
@@ -10,7 +18,7 @@ h1, h2, h3 {
      --text-color: #333333;
      --bg-color: #f9f9fa;
      --card-bg: #ffffff;
-     --font-main: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+     --font-main: "Nunito", Roboto, Helvetica, Arial, sans-serif;
      --transition-speed: 0.3s;
  }
 
@@ -143,7 +151,7 @@ h1, h2, h3 {
  }
 
  .btn:hover {
-     background-color: #357ABD;
+     background-color: #000;
      transform: translateY(-2px);
      color: #fff;
  }
