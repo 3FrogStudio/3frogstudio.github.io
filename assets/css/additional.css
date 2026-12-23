@@ -39,6 +39,15 @@ h1, h2, h3 {
      color: #357ABD;
  }
 
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+    padding: 20px;
+    font-family: JetBrainsMono;
+  }
+
+
  /* --- NAVIGATION --- */
  header {
      background-color: var(--card-bg);
